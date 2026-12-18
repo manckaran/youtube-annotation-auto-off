@@ -19,6 +19,11 @@ No more manually switching annotations off every time you open a video.
 - **Lightweight:** Designed to run with minimal overhead.
 - **Clean interface:** A modern, dark-themed popup with a simple toggle and status indicator.
 
+## Screenshot
+
+<img width="446" height="626" alt="image" src="https://github.com/user-attachments/assets/84000ab5-9a7b-4fb6-8ef0-ab37940b6b7d" />
+
+
 ## Preview
 
 The extension includes a simple control panel where you can enable or pause automatic annotation management.
