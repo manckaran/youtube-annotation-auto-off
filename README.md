@@ -19,9 +19,10 @@ No more manually switching annotations off every time you open a video.
 - **Lightweight:** Designed to run with minimal overhead.
 - **Clean interface:** A modern, dark-themed popup with a simple toggle and status indicator.
 
-## Screenshot
+## Screenshots
 
-<img width="446" height="626" alt="image" src="https://github.com/user-attachments/assets/84000ab5-9a7b-4fb6-8ef0-ab37940b6b7d" />
+<img width="446" height="626" alt="image" src="https://github.com/user-attachments/assets/84000ab5-9a7b-4fb6-8ef0-ab37940b6b7d" /> <img width="381" height="386" alt="image" src="https://github.com/user-attachments/assets/f1849bc8-3b5f-4e33-8c1f-c26d474ca144" />
+
 
 
 ## Preview
